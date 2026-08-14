@@ -1,0 +1,42 @@
+[
+  {
+    "id": "document-intelligence",
+    "title": "Document Intelligence",
+    "capability": "OCR + LLM extraction of KYC docs (PAN, Aadhaar, passport, company filings for UHNI).",
+    "stories": [
+      { "persona": "Operational user", "story": "OCR + LLM extraction of KYC docs so I can focus on exception handling and strategy." },
+      { "persona": "Executive sponsor", "story": "Visibility into the business outcome this pillar drives, to track value capture." },
+      { "persona": "Auditor", "story": "Every decision from this pillar is replayable with its rationale and model version." }
+    ]
+  },
+  {
+    "id": "aml-risk-assessment",
+    "title": "AML Risk Assessment",
+    "capability": "PEP + sanctions + adverse-media + network analytics for risk-tier assignment.",
+    "stories": [
+      { "persona": "Operational user", "story": "PEP + sanctions + adverse-media + network analytics for risk-tier assignment." },
+      { "persona": "Executive sponsor", "story": "Visibility into the business outcome this pillar drives, to track value capture." },
+      { "persona": "Auditor", "story": "Every decision from this pillar is replayable with its rationale and model version." }
+    ]
+  },
+  {
+    "id": "onboarding-agent",
+    "title": "Onboarding Agent",
+    "capability": "Agentic orchestration of the journey with client-facing transparency.",
+    "stories": [
+      { "persona": "Operational user", "story": "Agentic orchestration of the journey with client-facing transparency." },
+      { "persona": "Executive sponsor", "story": "Visibility into the business outcome this pillar drives, to track value capture." },
+      { "persona": "Auditor", "story": "Every decision from this pillar is replayable with its rationale and model version." }
+    ]
+  },
+  {
+    "id": "case-memory",
+    "title": "Case Memory",
+    "capability": "Every case, every exception, every regulatory finding captured.",
+    "stories": [
+      { "persona": "Operational user", "story": "Every case, every exception, every regulatory finding captured." },
+      { "persona": "Executive sponsor", "story": "Visibility into the business outcome this pillar drives, to track value capture." },
+      { "persona": "Auditor", "story": "Every decision from this pillar is replayable with its rationale and model version." }
+    ]
+  }
+]

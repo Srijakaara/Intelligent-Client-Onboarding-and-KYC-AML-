@@ -1,0 +1,38 @@
+[
+  {
+    "id": "usr-001",
+    "name": "Ishaan Mehta",
+    "email": "ishaan.mehta@aurum.ai",
+    "password": "Workbench@123",
+    "role": "operational",
+    "roleLabel": "Operational Workbench",
+    "roleDescription": "Daily driver for the operational user role — work-queue, rationale, approve/edit/reject."
+  },
+  {
+    "id": "usr-002",
+    "name": "Priya Nair",
+    "email": "priya.nair@aurum.ai",
+    "password": "Auditor@123",
+    "role": "auditor",
+    "roleLabel": "Auditor Console",
+    "roleDescription": "Replay and verify any POC decision with full rationale and inputs."
+  },
+  {
+    "id": "usr-003",
+    "name": "Rohan Kapoor",
+    "email": "rohan.kapoor@aurum.ai",
+    "password": "Executive@123",
+    "role": "executive",
+    "roleLabel": "Executive Sponsor",
+    "roleDescription": "Real-time outcome visibility on the primary business KPI, with drill-down."
+  },
+  {
+    "id": "usr-004",
+    "name": "Ananya Sharma",
+    "email": "ananya.sharma@aurum.ai",
+    "password": "Admin@123",
+    "role": "admin",
+    "roleLabel": "Admin Console",
+    "roleDescription": "Roles, autonomy envelopes, integration management, release gates."
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "operational": [
+    { "label": "Home", "path": "/", "icon": "Home" },
+    { "label": "Workbench", "path": "/workbench", "icon": "LayoutList" }
+  ],
+  "auditor": [
+    { "label": "Home", "path": "/", "icon": "Home" },
+    { "label": "Auditor Console", "path": "/auditor", "icon": "ShieldCheck" }
+  ],
+  "executive": [
+    { "label": "Home", "path": "/", "icon": "Home" },
+    { "label": "Executive Dashboard", "path": "/executive", "icon": "BarChart3" }
+  ],
+  "admin": [
+    { "label": "Home", "path": "/", "icon": "Home" },
+    { "label": "Admin Console", "path": "/admin", "icon": "Settings" }
+  ]
+}

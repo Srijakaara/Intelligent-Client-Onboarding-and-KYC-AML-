@@ -1,0 +1,6 @@
+[
+  { "id": "hni-below-10cr", "segment": "HNI", "valueBand": "Up to ₹10 Cr", "autoApprovalEnabled": true, "confidenceThreshold": 90 },
+  { "id": "hni-10-25cr", "segment": "HNI", "valueBand": "₹10-25 Cr", "autoApprovalEnabled": true, "confidenceThreshold": 94 },
+  { "id": "uhni-50-100cr", "segment": "UHNI", "valueBand": "₹50-100 Cr", "autoApprovalEnabled": false, "confidenceThreshold": 97 },
+  { "id": "uhni-100cr-plus", "segment": "UHNI", "valueBand": "₹100 Cr+", "autoApprovalEnabled": false, "confidenceThreshold": 99 }
+]

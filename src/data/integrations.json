@@ -1,0 +1,7 @@
+[
+  { "id": "kra-ckyc", "name": "KRA + CKYC", "status": "Connected", "mechanism": "REST / file-drop", "lastSync": "2026-08-13T06:00:00Z" },
+  { "id": "digilocker", "name": "DigiLocker", "status": "Connected", "mechanism": "REST", "lastSync": "2026-08-13T06:00:00Z" },
+  { "id": "custom-kyc", "name": "Custom KYC Flow", "status": "Connected", "mechanism": "Event stream", "lastSync": "2026-08-13T05:45:00Z" },
+  { "id": "mca-data", "name": "MCA Data", "status": "Connected", "mechanism": "REST / file-drop", "lastSync": "2026-08-13T04:30:00Z" },
+  { "id": "salesforce-fs", "name": "Salesforce Financial Services", "status": "Degraded", "mechanism": "REST", "lastSync": "2026-08-12T22:10:00Z" }
+]

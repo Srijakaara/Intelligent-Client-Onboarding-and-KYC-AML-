@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.env
+.env.*
+Approach_OnboardingKYCAML_Aurum.pdf
+PRD_OnboardingKYCAML_Aurum.pdf
+*.tsbuildinfo

@@ -1,0 +1,6 @@
+[
+  { "pillarId": "document-intelligence", "modelVersion": "document-intel-v3.0.2", "modelCard": "signed", "biasReport": "passed", "rollbackPlan": "documented", "shadowGate": "92% expert-agreement", "gateStatus": "Production-band" },
+  { "pillarId": "aml-risk-assessment", "modelVersion": "aml-risk-v1.8.4", "modelCard": "signed", "biasReport": "passed", "rollbackPlan": "documented", "shadowGate": "89% expert-agreement", "gateStatus": "Shadow" },
+  { "pillarId": "onboarding-agent", "modelVersion": "onboarding-agent-v2.1.0", "modelCard": "signed", "biasReport": "passed", "rollbackPlan": "documented", "shadowGate": "90% expert-agreement", "gateStatus": "Production-band" },
+  { "pillarId": "case-memory", "modelVersion": "case-memory-v1.4.1", "modelCard": "signed", "biasReport": "in review", "rollbackPlan": "documented", "shadowGate": "88% expert-agreement", "gateStatus": "Shadow" }
+]

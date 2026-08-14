@@ -1,0 +1,74 @@
+[
+  {
+    "caseId": "CASE-3004",
+    "user": "Farah Sheikh",
+    "action": "Approve",
+    "reasonCode": "RISK-REVIEWED-CLEARED",
+    "previousState": "Pending",
+    "newState": "Approved",
+    "timestamp": "2026-08-06T11:30:00Z"
+  },
+  {
+    "caseId": "CASE-3007",
+    "user": "Priya Nair",
+    "action": "Reject",
+    "reasonCode": "AML-FINDING-UNRESOLVED",
+    "previousState": "Pending",
+    "newState": "Rejected",
+    "timestamp": "2026-08-05T11:30:00Z"
+  },
+  {
+    "caseId": "CASE-3008",
+    "user": "Neha Rastogi",
+    "action": "Approve",
+    "reasonCode": "RISK-REVIEWED-CLEARED",
+    "previousState": "Pending",
+    "newState": "Approved",
+    "timestamp": "2026-08-09T11:30:00Z"
+  },
+  {
+    "caseId": "CASE-3012",
+    "user": "Farah Sheikh",
+    "action": "Approve",
+    "reasonCode": "RISK-REVIEWED-CLEARED",
+    "previousState": "Pending",
+    "newState": "Approved",
+    "timestamp": "2026-08-04T11:30:00Z"
+  },
+  {
+    "caseId": "CASE-3015",
+    "user": "Farah Sheikh",
+    "action": "Approve",
+    "reasonCode": "RISK-REVIEWED-CLEARED",
+    "previousState": "Pending",
+    "newState": "Approved",
+    "timestamp": "2026-08-03T11:30:00Z"
+  },
+  {
+    "caseId": "CASE-3016",
+    "user": "Priya Nair",
+    "action": "Reject",
+    "reasonCode": "AML-FINDING-UNRESOLVED",
+    "previousState": "Pending",
+    "newState": "Rejected",
+    "timestamp": "2026-08-02T11:30:00Z"
+  },
+  {
+    "caseId": "CASE-3019",
+    "user": "Kabir Anand",
+    "action": "Approve",
+    "reasonCode": "RISK-REVIEWED-CLEARED",
+    "previousState": "Pending",
+    "newState": "Approved",
+    "timestamp": "2026-08-10T11:30:00Z"
+  },
+  {
+    "caseId": "CASE-3023",
+    "user": "Neha Rastogi",
+    "action": "Approve",
+    "reasonCode": "RISK-REVIEWED-CLEARED",
+    "previousState": "Pending",
+    "newState": "Approved",
+    "timestamp": "2026-08-07T11:30:00Z"
+  }
+]

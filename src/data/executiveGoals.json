@@ -1,0 +1,97 @@
+[
+  {
+    "id": "kpi-onboarding-cycle",
+    "pillarId": "onboarding-agent",
+    "title": "HNI Onboarding Cycle",
+    "unit": "days",
+    "direction": "down",
+    "baseline": 10,
+    "current": 4.2,
+    "target": 3,
+    "summary": "Move HNI onboarding cycle from 10 days to 3 days on the POC footprint by Week 10.",
+    "trend": [
+      { "period": "W5", "value": 9.1 },
+      { "period": "W6", "value": 7.8 },
+      { "period": "W7", "value": 6.4 },
+      { "period": "W8", "value": 5.3 },
+      { "period": "W9", "value": 4.6 },
+      { "period": "W10", "value": 4.2 }
+    ]
+  },
+  {
+    "id": "kpi-abandonment",
+    "pillarId": "onboarding-agent",
+    "title": "Client Abandonment During Onboarding",
+    "unit": "%",
+    "direction": "down",
+    "baseline": 18,
+    "current": 11.5,
+    "target": 9,
+    "summary": "Move client-abandonment during onboarding from 18% to 9% on the POC footprint by Week 10.",
+    "trend": [
+      { "period": "W5", "value": 16.8 },
+      { "period": "W6", "value": 15.1 },
+      { "period": "W7", "value": 13.6 },
+      { "period": "W8", "value": 12.4 },
+      { "period": "W9", "value": 11.9 },
+      { "period": "W10", "value": 11.5 }
+    ]
+  },
+  {
+    "id": "kpi-ops-cost",
+    "pillarId": "case-memory",
+    "title": "Ops Cost per Onboarded Client",
+    "unit": "% vs baseline",
+    "direction": "down",
+    "baseline": 0,
+    "current": -21,
+    "target": -30,
+    "summary": "Move Ops cost per onboarded client from baseline to −30% on the POC footprint by Week 10.",
+    "trend": [
+      { "period": "W5", "value": -6 },
+      { "period": "W6", "value": -10 },
+      { "period": "W7", "value": -14 },
+      { "period": "W8", "value": -17 },
+      { "period": "W9", "value": -19 },
+      { "period": "W10", "value": -21 }
+    ]
+  },
+  {
+    "id": "kpi-kyc-refresh",
+    "pillarId": "case-memory",
+    "title": "KYC-Refresh Cycle",
+    "unit": "% vs baseline",
+    "direction": "down",
+    "baseline": 0,
+    "current": -38,
+    "target": -50,
+    "summary": "Move KYC-refresh cycle from baseline to −50% on the POC footprint by Week 10.",
+    "trend": [
+      { "period": "W5", "value": -12 },
+      { "period": "W6", "value": -20 },
+      { "period": "W7", "value": -27 },
+      { "period": "W8", "value": -32 },
+      { "period": "W9", "value": -36 },
+      { "period": "W10", "value": -38 }
+    ]
+  },
+  {
+    "id": "kpi-aml-fp",
+    "pillarId": "aml-risk-assessment",
+    "title": "AML False-Positive Rate",
+    "unit": "% vs baseline",
+    "direction": "down",
+    "baseline": 0,
+    "current": -27,
+    "target": -35,
+    "summary": "Move AML false-positive rate from baseline to −35% on the POC footprint by Week 10.",
+    "trend": [
+      { "period": "W5", "value": -8 },
+      { "period": "W6", "value": -14 },
+      { "period": "W7", "value": -19 },
+      { "period": "W8", "value": -23 },
+      { "period": "W9", "value": -26 },
+      { "period": "W10", "value": -27 }
+    ]
+  }
+]

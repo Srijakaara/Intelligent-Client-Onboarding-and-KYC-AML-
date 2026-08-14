@@ -1,0 +1,938 @@
+{
+  "CASE-3001": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meridian Family Trust",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "illegible",
+      "extractedFields": {},
+      "issues": [
+        "Scan quality below OCR confidence threshold — re-upload requested."
+      ]
+    },
+    {
+      "docType": "Passport",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meridian Family Trust",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Company Filing (MCA)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meridian Family Trust",
+        "documentId": "XXXX-1111",
+        "issueDate": "2023-04-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Source-of-Wealth Declaration",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meridian Family Trust",
+        "documentId": "XXXX-1148",
+        "issueDate": "2023-05-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3002": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Vikram Chaudhary",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Vikram Chaudhary",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Vikram Chaudhary",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3003": [
+    {
+      "docType": "PAN Card",
+      "status": "mismatch",
+      "extractedFields": {
+        "name": "Saraf Textiles Pvt Ltd",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": [
+        "Name on document does not match application form (spelling variant detected)."
+      ]
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "missing",
+      "extractedFields": {},
+      "issues": [
+        "Document not submitted by client — requested via portal reminder."
+      ]
+    },
+    {
+      "docType": "Passport",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Saraf Textiles Pvt Ltd",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Company Filing (MCA)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Saraf Textiles Pvt Ltd",
+        "documentId": "XXXX-1111",
+        "issueDate": "2023-04-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Source-of-Wealth Declaration",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Saraf Textiles Pvt Ltd",
+        "documentId": "XXXX-1148",
+        "issueDate": "2023-05-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3004": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Ritika Bose",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Ritika Bose",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Ritika Bose",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3005": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Devraj Oberoi",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "illegible",
+      "extractedFields": {},
+      "issues": [
+        "Scan quality below OCR confidence threshold — re-upload requested."
+      ]
+    },
+    {
+      "docType": "Passport",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Devraj Oberoi",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Company Filing (MCA)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Devraj Oberoi",
+        "documentId": "XXXX-1111",
+        "issueDate": "2023-04-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Source-of-Wealth Declaration",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Devraj Oberoi",
+        "documentId": "XXXX-1148",
+        "issueDate": "2023-05-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3006": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Anaya Reddy",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Anaya Reddy",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Anaya Reddy",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3007": [
+    {
+      "docType": "PAN Card",
+      "status": "mismatch",
+      "extractedFields": {
+        "name": "Oberoi Holdings LLP",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": [
+        "Name on document does not match application form (spelling variant detected)."
+      ]
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "missing",
+      "extractedFields": {},
+      "issues": [
+        "Document not submitted by client — requested via portal reminder."
+      ]
+    },
+    {
+      "docType": "Passport",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Oberoi Holdings LLP",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Company Filing (MCA)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Oberoi Holdings LLP",
+        "documentId": "XXXX-1111",
+        "issueDate": "2023-04-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Source-of-Wealth Declaration",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Oberoi Holdings LLP",
+        "documentId": "XXXX-1148",
+        "issueDate": "2023-05-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3008": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Simran Kaur Gill",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Simran Kaur Gill",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Simran Kaur Gill",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3009": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Arjun Malhotra",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "illegible",
+      "extractedFields": {},
+      "issues": [
+        "Scan quality below OCR confidence threshold — re-upload requested."
+      ]
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Arjun Malhotra",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3010": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Lakshmi Iyer",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Lakshmi Iyer",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Lakshmi Iyer",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3011": [
+    {
+      "docType": "PAN Card",
+      "status": "mismatch",
+      "extractedFields": {
+        "name": "Meraki Ventures Fund",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": [
+        "Name on document does not match application form (spelling variant detected)."
+      ]
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "missing",
+      "extractedFields": {},
+      "issues": [
+        "Document not submitted by client — requested via portal reminder."
+      ]
+    },
+    {
+      "docType": "Passport",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meraki Ventures Fund",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Company Filing (MCA)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meraki Ventures Fund",
+        "documentId": "XXXX-1111",
+        "issueDate": "2023-04-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Source-of-Wealth Declaration",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meraki Ventures Fund",
+        "documentId": "XXXX-1148",
+        "issueDate": "2023-05-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3012": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Yash Bhargava",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Yash Bhargava",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Yash Bhargava",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3013": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Kavita Deshmukh",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "illegible",
+      "extractedFields": {},
+      "issues": [
+        "Scan quality below OCR confidence threshold — re-upload requested."
+      ]
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Kavita Deshmukh",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3014": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Nikhil Wadhwa",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Nikhil Wadhwa",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Nikhil Wadhwa",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3015": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Chandra Family Office",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Chandra Family Office",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Passport",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Chandra Family Office",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Company Filing (MCA)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Chandra Family Office",
+        "documentId": "XXXX-1111",
+        "issueDate": "2023-04-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Source-of-Wealth Declaration",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Chandra Family Office",
+        "documentId": "XXXX-1148",
+        "issueDate": "2023-05-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3016": [
+    {
+      "docType": "PAN Card",
+      "status": "mismatch",
+      "extractedFields": {
+        "name": "Rahul Sinha",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": [
+        "Name on document does not match application form (spelling variant detected)."
+      ]
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "missing",
+      "extractedFields": {},
+      "issues": [
+        "Document not submitted by client — requested via portal reminder."
+      ]
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Rahul Sinha",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3017": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meera Pillai",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meera Pillai",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Meera Pillai",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3018": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Bansal Capital Advisors",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "illegible",
+      "extractedFields": {},
+      "issues": [
+        "Scan quality below OCR confidence threshold — re-upload requested."
+      ]
+    },
+    {
+      "docType": "Passport",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Bansal Capital Advisors",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Company Filing (MCA)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Bansal Capital Advisors",
+        "documentId": "XXXX-1111",
+        "issueDate": "2023-04-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Source-of-Wealth Declaration",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Bansal Capital Advisors",
+        "documentId": "XXXX-1148",
+        "issueDate": "2023-05-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3019": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Tanvi Chatterjee",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Tanvi Chatterjee",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Tanvi Chatterjee",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3020": [
+    {
+      "docType": "PAN Card",
+      "status": "mismatch",
+      "extractedFields": {
+        "name": "Suresh Raina Holdings",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": [
+        "Name on document does not match application form (spelling variant detected)."
+      ]
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "missing",
+      "extractedFields": {},
+      "issues": [
+        "Document not submitted by client — requested via portal reminder."
+      ]
+    },
+    {
+      "docType": "Passport",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Suresh Raina Holdings",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Company Filing (MCA)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Suresh Raina Holdings",
+        "documentId": "XXXX-1111",
+        "issueDate": "2023-04-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Source-of-Wealth Declaration",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Suresh Raina Holdings",
+        "documentId": "XXXX-1148",
+        "issueDate": "2023-05-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3021": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Farhan Qureshi",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Farhan Qureshi",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Farhan Qureshi",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3022": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Ojasvi Trust",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "illegible",
+      "extractedFields": {},
+      "issues": [
+        "Scan quality below OCR confidence threshold — re-upload requested."
+      ]
+    },
+    {
+      "docType": "Passport",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Ojasvi Trust",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Company Filing (MCA)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Ojasvi Trust",
+        "documentId": "XXXX-1111",
+        "issueDate": "2023-04-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Source-of-Wealth Declaration",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Ojasvi Trust",
+        "documentId": "XXXX-1148",
+        "issueDate": "2023-05-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3023": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Preeti Jaiswal",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Preeti Jaiswal",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Preeti Jaiswal",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ],
+  "CASE-3024": [
+    {
+      "docType": "PAN Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Zubin Irani",
+        "documentId": "XXXX-1000",
+        "issueDate": "2023-01-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Aadhaar Card",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Zubin Irani",
+        "documentId": "XXXX-1037",
+        "issueDate": "2023-02-14"
+      },
+      "issues": []
+    },
+    {
+      "docType": "Bank Statement (6mo)",
+      "status": "verified",
+      "extractedFields": {
+        "name": "Zubin Irani",
+        "documentId": "XXXX-1074",
+        "issueDate": "2023-03-14"
+      },
+      "issues": []
+    }
+  ]
+}

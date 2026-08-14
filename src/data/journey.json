@@ -1,0 +1,1010 @@
+{
+  "CASE-3001": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-10T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-10T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-10T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-10T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case awaiting operational reviewer action in the work queue.",
+      "clientFacingScript": "Your application is in final review — thank you for your patience.",
+      "regulatoryNote": "Case held in HITL queue; SLA clock running per configured envelope.",
+      "timestamp": "2026-08-10T13:00:00Z"
+    }
+  ],
+  "CASE-3002": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-11T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-11T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-11T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to automated approval path — confidence and risk thresholds met.",
+      "clientFacingScript": "Good news — your account has been approved.",
+      "regulatoryNote": "Auto-approval permitted within the configured autonomy envelope for this segment/value band.",
+      "timestamp": "2026-08-11T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-11T13:00:00Z"
+    }
+  ],
+  "CASE-3003": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-08T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-08T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-08T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-08T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case awaiting operational reviewer action in the work queue.",
+      "clientFacingScript": "Your application is in final review — thank you for your patience.",
+      "regulatoryNote": "Case held in HITL queue; SLA clock running per configured envelope.",
+      "timestamp": "2026-08-08T13:00:00Z"
+    }
+  ],
+  "CASE-3004": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-06T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-06T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-06T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-06T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-06T13:00:00Z"
+    }
+  ],
+  "CASE-3005": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-12T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-12T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-12T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-12T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case awaiting operational reviewer action in the work queue.",
+      "clientFacingScript": "Your application is in final review — thank you for your patience.",
+      "regulatoryNote": "Case held in HITL queue; SLA clock running per configured envelope.",
+      "timestamp": "2026-08-12T13:00:00Z"
+    }
+  ],
+  "CASE-3006": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-12T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-12T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-12T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to automated approval path — confidence and risk thresholds met.",
+      "clientFacingScript": "Good news — your account has been approved.",
+      "regulatoryNote": "Auto-approval permitted within the configured autonomy envelope for this segment/value band.",
+      "timestamp": "2026-08-12T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-12T13:00:00Z"
+    }
+  ],
+  "CASE-3007": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-05T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-05T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-05T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-05T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Operational reviewer rejects the case citing unresolved AML or documentation findings.",
+      "clientFacingScript": "We are unable to proceed with your application at this time; our team will contact you.",
+      "regulatoryNote": "Rejection rationale and reviewer identity captured in immutable audit log.",
+      "timestamp": "2026-08-05T13:00:00Z"
+    }
+  ],
+  "CASE-3008": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-09T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-09T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-09T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-09T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-09T13:00:00Z"
+    }
+  ],
+  "CASE-3009": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-12T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-12T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-12T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-12T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case awaiting operational reviewer action in the work queue.",
+      "clientFacingScript": "Your application is in final review — thank you for your patience.",
+      "regulatoryNote": "Case held in HITL queue; SLA clock running per configured envelope.",
+      "timestamp": "2026-08-12T13:00:00Z"
+    }
+  ],
+  "CASE-3010": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-11T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-11T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-11T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to automated approval path — confidence and risk thresholds met.",
+      "clientFacingScript": "Good news — your account has been approved.",
+      "regulatoryNote": "Auto-approval permitted within the configured autonomy envelope for this segment/value band.",
+      "timestamp": "2026-08-11T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-11T13:00:00Z"
+    }
+  ],
+  "CASE-3011": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-07T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-07T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-07T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-07T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case awaiting operational reviewer action in the work queue.",
+      "clientFacingScript": "Your application is in final review — thank you for your patience.",
+      "regulatoryNote": "Case held in HITL queue; SLA clock running per configured envelope.",
+      "timestamp": "2026-08-07T13:00:00Z"
+    }
+  ],
+  "CASE-3012": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-04T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-04T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-04T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-04T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-04T13:00:00Z"
+    }
+  ],
+  "CASE-3013": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-12T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-12T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-12T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-12T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case awaiting operational reviewer action in the work queue.",
+      "clientFacingScript": "Your application is in final review — thank you for your patience.",
+      "regulatoryNote": "Case held in HITL queue; SLA clock running per configured envelope.",
+      "timestamp": "2026-08-12T13:00:00Z"
+    }
+  ],
+  "CASE-3014": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-13T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-13T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-13T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to automated approval path — confidence and risk thresholds met.",
+      "clientFacingScript": "Good news — your account has been approved.",
+      "regulatoryNote": "Auto-approval permitted within the configured autonomy envelope for this segment/value band.",
+      "timestamp": "2026-08-13T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-13T13:00:00Z"
+    }
+  ],
+  "CASE-3015": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-03T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-03T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-03T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-03T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-03T13:00:00Z"
+    }
+  ],
+  "CASE-3016": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-02T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-02T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-02T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-02T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Operational reviewer rejects the case citing unresolved AML or documentation findings.",
+      "clientFacingScript": "We are unable to proceed with your application at this time; our team will contact you.",
+      "regulatoryNote": "Rejection rationale and reviewer identity captured in immutable audit log.",
+      "timestamp": "2026-08-02T13:00:00Z"
+    }
+  ],
+  "CASE-3017": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-11T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-11T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-11T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to automated approval path — confidence and risk thresholds met.",
+      "clientFacingScript": "Good news — your account has been approved.",
+      "regulatoryNote": "Auto-approval permitted within the configured autonomy envelope for this segment/value band.",
+      "timestamp": "2026-08-11T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-11T13:00:00Z"
+    }
+  ],
+  "CASE-3018": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-12T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-12T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-12T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-12T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case awaiting operational reviewer action in the work queue.",
+      "clientFacingScript": "Your application is in final review — thank you for your patience.",
+      "regulatoryNote": "Case held in HITL queue; SLA clock running per configured envelope.",
+      "timestamp": "2026-08-12T13:00:00Z"
+    }
+  ],
+  "CASE-3019": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-10T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-10T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-10T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-10T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-10T13:00:00Z"
+    }
+  ],
+  "CASE-3020": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-09T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-09T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-09T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-09T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case awaiting operational reviewer action in the work queue.",
+      "clientFacingScript": "Your application is in final review — thank you for your patience.",
+      "regulatoryNote": "Case held in HITL queue; SLA clock running per configured envelope.",
+      "timestamp": "2026-08-09T13:00:00Z"
+    }
+  ],
+  "CASE-3021": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-13T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-13T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-13T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to automated approval path — confidence and risk thresholds met.",
+      "clientFacingScript": "Good news — your account has been approved.",
+      "regulatoryNote": "Auto-approval permitted within the configured autonomy envelope for this segment/value band.",
+      "timestamp": "2026-08-13T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-13T13:00:00Z"
+    }
+  ],
+  "CASE-3022": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-12T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-12T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-12T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-12T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case awaiting operational reviewer action in the work queue.",
+      "clientFacingScript": "Your application is in final review — thank you for your patience.",
+      "regulatoryNote": "Case held in HITL queue; SLA clock running per configured envelope.",
+      "timestamp": "2026-08-12T13:00:00Z"
+    }
+  ],
+  "CASE-3023": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-07T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-07T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-07T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to human-in-the-loop review — confidence or risk threshold triggered escalation.",
+      "clientFacingScript": "Your application needs a quick review by our onboarding team — we will update you shortly.",
+      "regulatoryNote": "Low-confidence and high-value-band cases route to mandatory HITL review per POC safety gate.",
+      "timestamp": "2026-08-07T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-07T13:00:00Z"
+    }
+  ],
+  "CASE-3024": [
+    {
+      "step": 1,
+      "actor": "Client",
+      "description": "Client submits onboarding application and uploads KYC documents via secure portal.",
+      "clientFacingScript": "Thanks for submitting your documents — our system is reviewing them now.",
+      "regulatoryNote": "Consent captured under DPDP 2023; purpose-limitation notice served at submission.",
+      "timestamp": "2026-08-12T09:00:00Z"
+    },
+    {
+      "step": 2,
+      "actor": "AI",
+      "description": "Document Intelligence pillar runs OCR + LLM extraction against submitted KYC documents.",
+      "clientFacingScript": "We are verifying your identity documents using AI-assisted checks.",
+      "regulatoryNote": "Extraction logged with model version and confidence score for audit replay.",
+      "timestamp": "2026-08-12T10:00:00Z"
+    },
+    {
+      "step": 3,
+      "actor": "AI",
+      "description": "AML Risk Assessment pillar runs PEP, sanctions, and adverse-media screening.",
+      "clientFacingScript": "We are running standard regulatory background checks required for all new accounts.",
+      "regulatoryNote": "Screening performed against OFAC, UN, EU, and domestic watchlists per PMLA/KYC norms.",
+      "timestamp": "2026-08-12T11:00:00Z"
+    },
+    {
+      "step": 4,
+      "actor": "AI",
+      "description": "Onboarding Agent routes case to automated approval path — confidence and risk thresholds met.",
+      "clientFacingScript": "Good news — your account has been approved.",
+      "regulatoryNote": "Auto-approval permitted within the configured autonomy envelope for this segment/value band.",
+      "timestamp": "2026-08-12T12:00:00Z"
+    },
+    {
+      "step": 5,
+      "actor": "Ops",
+      "description": "Case finalized and client account activated.",
+      "clientFacingScript": "Your account is now active. Welcome to Aurum.",
+      "regulatoryNote": "Final decision, rationale, and model version stored for 7-year audit retention.",
+      "timestamp": "2026-08-12T13:00:00Z"
+    }
+  ]
+}

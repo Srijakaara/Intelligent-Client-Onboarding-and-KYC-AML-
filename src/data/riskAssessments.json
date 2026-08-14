@@ -1,0 +1,650 @@
+{
+  "CASE-3001": {
+    "riskTier": "High",
+    "pep": {
+      "flagged": true,
+      "details": "Direct or close-family PEP association identified; enhanced due diligence required."
+    },
+    "sanctions": {
+      "flagged": true,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 1,
+      "details": "Potential match against a sanctions list entry; escalated for manual disambiguation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 4,
+      "details": "Adverse media reporting linked to a regulatory inquiry or financial-crime allegation."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 3,
+      "summary": "Beneficial-ownership graph resolved across 3 linked entities; no undisclosed control structures detected beyond declared holding."
+    }
+  },
+  "CASE-3002": {
+    "riskTier": "Low",
+    "pep": {
+      "flagged": false,
+      "details": "No PEP association identified across domestic or international registers."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "No match against OFAC, UN, EU, or domestic sanctions lists."
+    },
+    "adverseMedia": {
+      "flagged": false,
+      "articlesReviewed": 0,
+      "details": "No adverse media coverage found in the trailing 24-month window."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3003": {
+    "riskTier": "High",
+    "pep": {
+      "flagged": true,
+      "details": "Direct or close-family PEP association identified; enhanced due diligence required."
+    },
+    "sanctions": {
+      "flagged": true,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 1,
+      "details": "Potential match against a sanctions list entry; escalated for manual disambiguation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 4,
+      "details": "Adverse media reporting linked to a regulatory inquiry or financial-crime allegation."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 3,
+      "summary": "Beneficial-ownership graph resolved across 3 linked entities; no undisclosed control structures detected beyond declared holding."
+    }
+  },
+  "CASE-3004": {
+    "riskTier": "Medium",
+    "pep": {
+      "flagged": true,
+      "details": "Distant family connection to a state-level public official flagged for review."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "Fuzzy name match against a watchlist entry; resolved as false positive pending confirmation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 2,
+      "details": "Minor adverse coverage related to a civil commercial dispute, non-financial-crime."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3005": {
+    "riskTier": "High",
+    "pep": {
+      "flagged": true,
+      "details": "Direct or close-family PEP association identified; enhanced due diligence required."
+    },
+    "sanctions": {
+      "flagged": true,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 1,
+      "details": "Potential match against a sanctions list entry; escalated for manual disambiguation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 4,
+      "details": "Adverse media reporting linked to a regulatory inquiry or financial-crime allegation."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 3,
+      "summary": "Beneficial-ownership graph resolved across 3 linked entities; no undisclosed control structures detected beyond declared holding."
+    }
+  },
+  "CASE-3006": {
+    "riskTier": "Low",
+    "pep": {
+      "flagged": false,
+      "details": "No PEP association identified across domestic or international registers."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "No match against OFAC, UN, EU, or domestic sanctions lists."
+    },
+    "adverseMedia": {
+      "flagged": false,
+      "articlesReviewed": 0,
+      "details": "No adverse media coverage found in the trailing 24-month window."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3007": {
+    "riskTier": "High",
+    "pep": {
+      "flagged": true,
+      "details": "Direct or close-family PEP association identified; enhanced due diligence required."
+    },
+    "sanctions": {
+      "flagged": true,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 1,
+      "details": "Potential match against a sanctions list entry; escalated for manual disambiguation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 4,
+      "details": "Adverse media reporting linked to a regulatory inquiry or financial-crime allegation."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 3,
+      "summary": "Beneficial-ownership graph resolved across 3 linked entities; no undisclosed control structures detected beyond declared holding."
+    }
+  },
+  "CASE-3008": {
+    "riskTier": "Low",
+    "pep": {
+      "flagged": false,
+      "details": "No PEP association identified across domestic or international registers."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "No match against OFAC, UN, EU, or domestic sanctions lists."
+    },
+    "adverseMedia": {
+      "flagged": false,
+      "articlesReviewed": 0,
+      "details": "No adverse media coverage found in the trailing 24-month window."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3009": {
+    "riskTier": "Medium",
+    "pep": {
+      "flagged": true,
+      "details": "Distant family connection to a state-level public official flagged for review."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "Fuzzy name match against a watchlist entry; resolved as false positive pending confirmation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 2,
+      "details": "Minor adverse coverage related to a civil commercial dispute, non-financial-crime."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3010": {
+    "riskTier": "Low",
+    "pep": {
+      "flagged": false,
+      "details": "No PEP association identified across domestic or international registers."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "No match against OFAC, UN, EU, or domestic sanctions lists."
+    },
+    "adverseMedia": {
+      "flagged": false,
+      "articlesReviewed": 0,
+      "details": "No adverse media coverage found in the trailing 24-month window."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3011": {
+    "riskTier": "High",
+    "pep": {
+      "flagged": true,
+      "details": "Direct or close-family PEP association identified; enhanced due diligence required."
+    },
+    "sanctions": {
+      "flagged": true,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 1,
+      "details": "Potential match against a sanctions list entry; escalated for manual disambiguation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 4,
+      "details": "Adverse media reporting linked to a regulatory inquiry or financial-crime allegation."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 3,
+      "summary": "Beneficial-ownership graph resolved across 3 linked entities; no undisclosed control structures detected beyond declared holding."
+    }
+  },
+  "CASE-3012": {
+    "riskTier": "Medium",
+    "pep": {
+      "flagged": true,
+      "details": "Distant family connection to a state-level public official flagged for review."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "Fuzzy name match against a watchlist entry; resolved as false positive pending confirmation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 2,
+      "details": "Minor adverse coverage related to a civil commercial dispute, non-financial-crime."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3013": {
+    "riskTier": "Medium",
+    "pep": {
+      "flagged": true,
+      "details": "Distant family connection to a state-level public official flagged for review."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "Fuzzy name match against a watchlist entry; resolved as false positive pending confirmation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 2,
+      "details": "Minor adverse coverage related to a civil commercial dispute, non-financial-crime."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3014": {
+    "riskTier": "Low",
+    "pep": {
+      "flagged": false,
+      "details": "No PEP association identified across domestic or international registers."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "No match against OFAC, UN, EU, or domestic sanctions lists."
+    },
+    "adverseMedia": {
+      "flagged": false,
+      "articlesReviewed": 0,
+      "details": "No adverse media coverage found in the trailing 24-month window."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3015": {
+    "riskTier": "Medium",
+    "pep": {
+      "flagged": true,
+      "details": "Distant family connection to a state-level public official flagged for review."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "Fuzzy name match against a watchlist entry; resolved as false positive pending confirmation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 2,
+      "details": "Minor adverse coverage related to a civil commercial dispute, non-financial-crime."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 3,
+      "summary": "Beneficial-ownership graph resolved across 3 linked entities; no undisclosed control structures detected beyond declared holding."
+    }
+  },
+  "CASE-3016": {
+    "riskTier": "High",
+    "pep": {
+      "flagged": true,
+      "details": "Direct or close-family PEP association identified; enhanced due diligence required."
+    },
+    "sanctions": {
+      "flagged": true,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 1,
+      "details": "Potential match against a sanctions list entry; escalated for manual disambiguation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 4,
+      "details": "Adverse media reporting linked to a regulatory inquiry or financial-crime allegation."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3017": {
+    "riskTier": "Low",
+    "pep": {
+      "flagged": false,
+      "details": "No PEP association identified across domestic or international registers."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "No match against OFAC, UN, EU, or domestic sanctions lists."
+    },
+    "adverseMedia": {
+      "flagged": false,
+      "articlesReviewed": 0,
+      "details": "No adverse media coverage found in the trailing 24-month window."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3018": {
+    "riskTier": "Medium",
+    "pep": {
+      "flagged": true,
+      "details": "Distant family connection to a state-level public official flagged for review."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "Fuzzy name match against a watchlist entry; resolved as false positive pending confirmation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 2,
+      "details": "Minor adverse coverage related to a civil commercial dispute, non-financial-crime."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 3,
+      "summary": "Beneficial-ownership graph resolved across 3 linked entities; no undisclosed control structures detected beyond declared holding."
+    }
+  },
+  "CASE-3019": {
+    "riskTier": "Low",
+    "pep": {
+      "flagged": false,
+      "details": "No PEP association identified across domestic or international registers."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "No match against OFAC, UN, EU, or domestic sanctions lists."
+    },
+    "adverseMedia": {
+      "flagged": false,
+      "articlesReviewed": 0,
+      "details": "No adverse media coverage found in the trailing 24-month window."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3020": {
+    "riskTier": "High",
+    "pep": {
+      "flagged": true,
+      "details": "Direct or close-family PEP association identified; enhanced due diligence required."
+    },
+    "sanctions": {
+      "flagged": true,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 1,
+      "details": "Potential match against a sanctions list entry; escalated for manual disambiguation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 4,
+      "details": "Adverse media reporting linked to a regulatory inquiry or financial-crime allegation."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 3,
+      "summary": "Beneficial-ownership graph resolved across 3 linked entities; no undisclosed control structures detected beyond declared holding."
+    }
+  },
+  "CASE-3021": {
+    "riskTier": "Low",
+    "pep": {
+      "flagged": false,
+      "details": "No PEP association identified across domestic or international registers."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "No match against OFAC, UN, EU, or domestic sanctions lists."
+    },
+    "adverseMedia": {
+      "flagged": false,
+      "articlesReviewed": 0,
+      "details": "No adverse media coverage found in the trailing 24-month window."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3022": {
+    "riskTier": "High",
+    "pep": {
+      "flagged": true,
+      "details": "Direct or close-family PEP association identified; enhanced due diligence required."
+    },
+    "sanctions": {
+      "flagged": true,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 1,
+      "details": "Potential match against a sanctions list entry; escalated for manual disambiguation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 4,
+      "details": "Adverse media reporting linked to a regulatory inquiry or financial-crime allegation."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 3,
+      "summary": "Beneficial-ownership graph resolved across 3 linked entities; no undisclosed control structures detected beyond declared holding."
+    }
+  },
+  "CASE-3023": {
+    "riskTier": "Medium",
+    "pep": {
+      "flagged": true,
+      "details": "Distant family connection to a state-level public official flagged for review."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "Fuzzy name match against a watchlist entry; resolved as false positive pending confirmation."
+    },
+    "adverseMedia": {
+      "flagged": true,
+      "articlesReviewed": 2,
+      "details": "Minor adverse coverage related to a civil commercial dispute, non-financial-crime."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  },
+  "CASE-3024": {
+    "riskTier": "Low",
+    "pep": {
+      "flagged": false,
+      "details": "No PEP association identified across domestic or international registers."
+    },
+    "sanctions": {
+      "flagged": false,
+      "listsChecked": [
+        "OFAC SDN",
+        "UN Consolidated",
+        "EU Consolidated",
+        "India MHA UAPA"
+      ],
+      "matches": 0,
+      "details": "No match against OFAC, UN, EU, or domestic sanctions lists."
+    },
+    "adverseMedia": {
+      "flagged": false,
+      "articlesReviewed": 0,
+      "details": "No adverse media coverage found in the trailing 24-month window."
+    },
+    "networkAnalytics": {
+      "relatedEntities": 1,
+      "summary": "Single-entity relationship; no linked-party network complexity detected."
+    }
+  }
+}
